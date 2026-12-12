@@ -8,16 +8,16 @@
 #include <addons/TokenHelper.h>
 #include <addons/RTDBHelper.h>
 
-#define WIFI_SSID      "YOUR_WIFI_NAME"
-#define WIFI_PASSWORD  "YOUR_WIFI_PASSWORD"
+#define WIFI_SSID      "WIFI_NAME"
+#define WIFI_PASSWORD  "WIFI_PASSWORD"
 
-#define API_KEY        "YOUR_FIREBASE_WEB_API_KEY"
-#define DATABASE_URL   "https://YOUR-PROJECT-default-rtdb.REGION.firebasedatabase.app/"
-#define USER_EMAIL     "YOUR_DEVICE_USER_EMAIL"
-#define USER_PASSWORD  "YOUR_DEVICE_USER_PASSWORD"
+#define API_KEY        "FIREBASE_WEB_API_KEY"
+#define DATABASE_URL   "https://PROJECT-default-rtdb.REGION.firebasedatabase.app/"
+#define USER_EMAIL     "DEVICE_USER_EMAIL"
+#define USER_PASSWORD  "DEVICE_USER_PASSWORD"
 
-#define BOT_TOKEN      "YOUR_TELEGRAM_BOT_TOKEN"
-#define CHAT_ID        "YOUR_TELEGRAM_CHAT_ID"
+#define BOT_TOKEN      "TELEGRAM_BOT_TOKEN"
+#define CHAT_ID        "TELEGRAM_CHAT_ID"
 
 #define TEMP_PIN  4
 #define PH_PIN    35
